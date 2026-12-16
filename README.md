@@ -4,6 +4,17 @@
   <img src="docs/evidence/aws-logo.png" alt="AWS" width="180">
 </p>
 
+<p align="center">
+  <a href="https://aws.amazon.com/"><img src="https://img.shields.io/badge/AWS-us--east--1-232F3E?logo=amazonwebservices&logoColor=white" alt="AWS"></a>
+  <a href="https://www.terraform.io/"><img src="https://img.shields.io/badge/Terraform-1.11%2B-7B42BC?logo=terraform&logoColor=white" alt="Terraform"></a>
+  <a href="https://github.com/features/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"></a>
+  <a href="https://www.consul.io/"><img src="https://img.shields.io/badge/Consul-Service%20discovery-F24C53?logo=consul&logoColor=white" alt="Consul"></a>
+  <a href="https://www.ansible.com/"><img src="https://img.shields.io/badge/Ansible-SSM-EE0000?logo=ansible&logoColor=white" alt="Ansible"></a>
+  <a href="https://aws.amazon.com/ecr/"><img src="https://img.shields.io/badge/Docker-ECR-2496ED?logo=docker&logoColor=white" alt="Docker"></a>
+  <a href="https://nginx.org/"><img src="https://img.shields.io/badge/Nginx-consul--template-009639?logo=nginx&logoColor=white" alt="Nginx"></a>
+  <a href="https://bagisto.com/"><img src="https://img.shields.io/badge/Bagisto-Laravel-FF2D20?logo=laravel&logoColor=white" alt="Laravel"></a>
+</p>
+
 A highly available e-commerce platform on AWS. Nginx finds healthy shop servers through Consul, not fixed IPs. Every tier lives in an Auto Scaling group across three Availability Zones, and every tier rebuilds itself when its instances are lost. GitHub Actions tests, scans, and ships each change to the shop as an immutable image, and Ansible rolls it out over Session Manager. No instance has a public IP or an SSH key.
 
 The storefront is [Bagisto](https://github.com/bagisto/bagisto), an open-source Laravel e-commerce application (MIT). This repository is the platform around it: network, infrastructure as code, service discovery, delivery pipeline, and operations.
@@ -17,15 +28,6 @@ The storefront is [Bagisto](https://github.com/bagisto/bagisto), an open-source 
 - **About ten minutes from merge to production**, with rollback to any earlier image by its git SHA.
 - **No fixed IPs.** Every server is found through Consul and AWS tags, so any instance can be replaced without a code change.
 - **Zero standing access.** No public IPs on instances, no SSH keys, and no stored AWS keys: Session Manager for access, OIDC for the pipeline.
-
-[![AWS](https://img.shields.io/badge/AWS-us--east--1-232F3E?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
-[![Terraform](https://img.shields.io/badge/Terraform-1.11%2B-7B42BC?logo=terraform&logoColor=white)](https://www.terraform.io/)
-[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
-[![Consul](https://img.shields.io/badge/Consul-Service%20discovery-F24C53?logo=consul&logoColor=white)](https://www.consul.io/)
-[![Ansible](https://img.shields.io/badge/Ansible-SSM-EE0000?logo=ansible&logoColor=white)](https://www.ansible.com/)
-[![Docker](https://img.shields.io/badge/Docker-ECR-2496ED?logo=docker&logoColor=white)](https://aws.amazon.com/ecr/)
-[![Nginx](https://img.shields.io/badge/Nginx-consul--template-009639?logo=nginx&logoColor=white)](https://nginx.org/)
-[![Laravel](https://img.shields.io/badge/Bagisto-Laravel-FF2D20?logo=laravel&logoColor=white)](https://bagisto.com/)
 
 | | |
 | --- | --- |
